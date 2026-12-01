@@ -38,17 +38,19 @@
 
 ---
 
-### 📊 Estadísticas de GitHub
+### 📊 Estadísticas y Actividad
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jess4587&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jess4587&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jess4587&theme=tokyonight&hide_border=true" height="165" alt="Racha en GitHub" />
 </p>
 
 ---
 
 ### 📫 Contacto
 <p align="left">
-  <a href="mailto:Jesus.spraus@gmail.com">
+  <a href="https://www.linkedin.com/in/TU_USUARIO_LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jesus.spraus@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
